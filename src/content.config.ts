@@ -43,7 +43,7 @@ const projects = defineCollection({
   schema: z.object({
     // A proper name stays as is; a descriptive one is translated.
     name: z.union([z.string(), localized]),
-    faculty: z.enum(['lettres', 'sciences', 'droit']),
+    faculty: z.enum(['lettres', 'sciences', 'droit', 'interfacultaire']),
     department: localized,
     summary: localized,
     funding: z.enum(['FNS', 'ERC']).optional(),
